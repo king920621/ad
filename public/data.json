@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026/12/4 01:28:37",
+  "lastUpdated": "2026/12/4 01:29:06",
   "sections": [
     {
       "title": "11~12月",
@@ -56,9 +56,9 @@
           "series": "ステラソラ",
           "id": "STS/W140-P01",
           "name": "巡遊者 ホタル(箔押し入り)",
-          "price": 500,
+          "price": 320,
           "rarity": "pr",
-          "prevPrice": null
+          "prevPrice": 500
         },
         {
           "series": "ステラソラ",
