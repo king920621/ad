@@ -8,7 +8,7 @@
           "series": "勝利の女神：NIKKE",
           "id": "NIK/S135-P01",
           "name": "ラピ：レッドフード - チェリッシュドレッド",
-          "price": 780,
+          "price": 500,
           "rarity": "pr",
           "prevPrice": 980
         },
@@ -16,7 +16,7 @@
           "series": "勝利の女神：NIKKE",
           "id": "NIK/S135-P01S",
           "name": "ラピ：レッドフード - チェリッシュドレッド(箔押し入り)",
-          "price": 3980,
+          "price": 3480,
           "rarity": "pr",
           "prevPrice": 7980
         },
@@ -40,7 +40,7 @@
           "series": "anemoi",
           "id": "ANM/W138-P06S",
           "name": "“風がつなぐ奇跡”朱比華(箔押し入り)",
-          "price": 420,
+          "price": 320,
           "rarity": "pr",
           "prevPrice": 1280
         },
@@ -48,7 +48,7 @@
           "series": "anemoi",
           "id": "ANM/W138-P06EX",
           "name": "“風がつなぐ奇跡”朱比華(箔押し入り)",
-          "price": 24800,
+          "price": 14800,
           "rarity": "pr+",
           "prevPrice": 29800
         },
@@ -56,7 +56,7 @@
           "series": "ステラソラ",
           "id": "STS/W140-P01",
           "name": "巡遊者 ホタル(箔押し入り)",
-          "price": 320,
+          "price": 220,
           "rarity": "pr",
           "prevPrice": 500
         },
@@ -64,7 +64,7 @@
           "series": "ステラソラ",
           "id": "STS/W140-P01S",
           "name": "巡遊者 ホタル(箔押し入り)",
-          "price": 980,
+          "price": 500,
           "rarity": "pr",
           "prevPrice": 1280
         },
@@ -72,7 +72,7 @@
           "series": "ステラソラ",
           "id": "STS/W140-P01EX",
           "name": "巡遊者 ホタル(箔押し入り)",
-          "price": 24800,
+          "price": 14800,
           "rarity": "pr+",
           "prevPrice": null
         },
@@ -99,107 +99,6 @@
           "price": 14800,
           "rarity": "pr+",
           "prevPrice": 19800
-        }
-      ]
-    },
-    {
-      "title": "9~10月",
-      "cards": [
-        {
-          "series": "葬送のフリーレン",
-          "id": "SFN/S136-P01",
-          "name": "Happy New Year フリーレン",
-          "price": 220,
-          "rarity": "pr",
-          "prevPrice": 500
-        },
-        {
-          "series": "葬送のフリーレン",
-          "id": "SFN/S136-P01S",
-          "name": "Happy New Year フリーレン(箔押し入り)",
-          "price": 980,
-          "rarity": "pr",
-          "prevPrice": 1780
-        },
-        {
-          "series": "葬送のフリーレン",
-          "id": "SFN/S136-P01EX",
-          "name": "Happy New Year フリーレン(箔押し入り)",
-          "price": 79800,
-          "rarity": "pr+",
-          "prevPrice": 89800
-        },
-        {
-          "series": "【推しの子】",
-          "id": "OSK/S133-P01",
-          "name": "Happy New Year ルビー＆アクア",
-          "price": 220,
-          "rarity": "pr",
-          "prevPrice": 420
-        },
-        {
-          "series": "【推しの子】",
-          "id": "OSK/S133-P01S",
-          "name": "Happy New Year ルビー＆アクア(箔押し入り)",
-          "price": 320,
-          "rarity": "pr",
-          "prevPrice": 680
-        },
-        {
-          "series": "【推しの子】",
-          "id": "OSK/S133-P01EX",
-          "name": "Happy New Year ルビー＆アクア(サイン入り)",
-          "price": 19800,
-          "rarity": "pr+",
-          "prevPrice": 24800
-        },
-        {
-          "series": "ブラウンダスト2",
-          "id": "BRD/W139-P01",
-          "name": "剣道部 ユースティア",
-          "price": 180,
-          "rarity": "pr",
-          "prevPrice": 220
-        },
-        {
-          "series": "ブラウンダスト2",
-          "id": "BRD/W139-P01S",
-          "name": "剣道部 ユースティア(箔押し入り)",
-          "price": 320,
-          "rarity": "pr",
-          "prevPrice": 680
-        },
-        {
-          "series": "ブラウンダスト2",
-          "id": "BRD/W139-P01EX",
-          "name": "剣道部 ユースティア(箔押し入り)",
-          "price": 24800,
-          "rarity": "pr+",
-          "prevPrice": 49800
-        },
-        {
-          "series": "Re:ゼロから始める異世界生活",
-          "id": "RZ/S132-P01",
-          "name": "最悪の災厄に、何度でも立ち向かえ スバル＆エミリア",
-          "price": 120,
-          "rarity": "pr",
-          "prevPrice": 220
-        },
-        {
-          "series": "Re:ゼロから始める異世界生活",
-          "id": "RZ/S132-P01S",
-          "name": "最悪の災厄に、何度でも立ち向かえ スバル＆エミリア(箔押し入り)",
-          "price": 220,
-          "rarity": "pr",
-          "prevPrice": 320
-        },
-        {
-          "series": "Re:ゼロから始める異世界生活",
-          "id": "RZ/S132-P01EX",
-          "name": "最悪の災厄に、何度でも立ち向かえ スバル＆エミリア(箔押し入り)",
-          "price": 6980,
-          "rarity": "pr+",
-          "prevPrice": 14800
         }
       ]
     },
@@ -252,7 +151,7 @@
           "series": "ステラソラ",
           "id": "STS/W140-P02S",
           "name": "雪に刻む足跡 フユカ(箔押し入り)",
-          "price": 6980,
+          "price": 3980,
           "rarity": "pr",
           "prevPrice": null
         },
@@ -260,73 +159,54 @@
           "series": "ステラソラ",
           "id": "STS/W140-P04EX",
           "name": "魔女のビッグニュース★ ミスティ(箔押し入り)",
-          "price": 39800,
+          "price": 24800,
           "rarity": "pr+",
           "prevPrice": null
         }
       ]
     },
     {
-      "title": "CX challenge：推しの子",
+      "title": "CX challenge：ガールズ＆パンツァー",
       "cards": [
         {
-          "series": "【推しの子】",
-          "id": "OSK/S133-P02S",
-          "name": "双子の撮影 アクア(箔押し入り)",
-          "price": 2480,
-          "rarity": "pr",
-          "prevPrice": 3480
-        },
-        {
-          "series": "【推しの子】",
-          "id": "OSK/S133-P02EX",
-          "name": "双子の撮影 アクア(サイン入り)",
-          "price": 49800,
-          "rarity": "pr+",
-          "prevPrice": 34800
-        }
-      ]
-    },
-    {
-      "title": "CX challenge：Re:ゼロから始める異世界生活",
-      "cards": [
-        {
-          "series": "Re:ゼロから始める異世界生活",
-          "id": "RZ/S132-P02S",
-          "name": "私の手を取って(箔押し入り)",
-          "price": 1280,
+          "series": "ガールズ＆パンツァー",
+          "id": "GUP/W141-P02S",
+          "name": "“わたしの戦車道”西住みほ(箔押し入り)",
+          "price": 1980,
           "rarity": "pr",
           "prevPrice": null
         },
         {
-          "series": "Re:ゼロから始める異世界生活",
-          "id": "RZ/S132-P03EX",
-          "name": "たまには息抜き エミリア(箔押し入り)",
+          "series": "ガールズ＆パンツァー",
+          "id": "GUP/W141-P02EX",
+          "name": "“わたしの戦車道”西住みほ(箔押し入り)",
           "price": 29800,
           "rarity": "pr+",
-          "prevPrice": 39800
+          "prevPrice": null
         }
       ]
     },
     {
-      "title": "CX challenge：葬送のフリーレン",
+      "title": "CX challenge：BanG Dream! [夢限大みゅーたいぷ]",
       "cards": [
         {
-          "series": "葬送のフリーレン",
-          "id": "SFN/S136-P02S",
-          "name": "新たな旅路(箔押し入り)",
-          "price": 5980,
+          "series": "BanG Dream! [夢限大みゅーたいぷ]",
+          "id": "BDY/W135-P06S",
+          "name": "夢限大みゅーたいぷ(箔押し入り)",
+          "price": 2480,
           "rarity": "pr",
-          "prevPrice": 9980
+          "prevPrice": null
         },
         {
-          "series": "葬送のフリーレン",
-          "id": "SFN/S136-P02EX",
-          "name": "新たな旅路(箔押し入り)",
-          "price": 59800,
+          "series": "BanG Dream! [夢限大みゅーたいぷ]",
+          "id": "BDY/W135-P06EX",
+          "name": "夢限大みゅーたいぷ(箔押し入り)",
+          "price": 7980,
           "rarity": "pr+",
-          "prevPrice": 79800
+          "prevPrice": null
         }
+      ]
+    }
       ]
     }
   ]
