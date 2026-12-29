@@ -10,6 +10,11 @@ import {
   updateCard,
   removeCard,
 } from './dataManager.js';
+import {
+  executePriceCheck,
+  getNotifyChannelId,
+  parseScheduleConfig,
+} from './priceChecker.js';
 
 // ==========================================
 // Autocomplete 處理
@@ -78,6 +83,45 @@ export async function handleCommand(interaction) {
         `🏷️ 版本：${card.rarity || '—'}\n` +
         `📚 作品：${card.series || '—'}`
       );
+    }
+
+    if (commandName === 'checkprices') {
+      const section = interaction.options.getString('section');
+      const notifyChannel = interaction.options.getBoolean('notify_channel') ?? false;
+      const { timeZone } = parseScheduleConfig();
+
+      await interaction.editReply(
+        `🔍 正在查詢 Yuyu-tei 最新販售價格${section ? `（區塊：${section}）` : ''}，請稍候...`
+      );
+
+      const { messages } = await executePriceCheck({
+        sectionTitle: section || null,
+        timeZone,
+      });
+
+      await interaction.editReply(messages[0]);
+      for (let i = 1; i < messages.length; i++) {
+        await interaction.followUp(messages[i]);
+      }
+
+      if (notifyChannel) {
+        const channelId = getNotifyChannelId();
+        if (!channelId) {
+          await interaction.followUp('⚠️ 尚未設定 `PRICE_NOTIFY_CHANNEL_ID`，無法推送至指定通知頻道。');
+        } else if (channelId !== interaction.channelId) {
+          const channel = await interaction.client.channels.fetch(channelId);
+          if (!channel || !channel.isTextBased()) {
+            await interaction.followUp(`⚠️ 無法存取指定通知頻道（ID: \`${channelId}\`）。`);
+          } else {
+            for (const msg of messages) {
+              await channel.send({ content: msg });
+            }
+            await interaction.followUp(`📨 已同步推送查價報告至 <#${channelId}>。`);
+          }
+        }
+      }
+
+      return;
     }
 
     // ---------- Title 操作 ----------

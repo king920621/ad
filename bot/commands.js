@@ -22,6 +22,16 @@ export const commands = [
       o.setName('cardid').setDescription('卡號，例如 SFN/S136-P01').setRequired(true)
     ),
 
+  new SlashCommandBuilder()
+    .setName('checkprices')
+    .setDescription('立即查詢 Yuyu-tei 最新售價並列出需更新清單（不修改資料）')
+    .addStringOption(o =>
+      o.setName('section').setDescription('只檢查指定標題區塊（留空則檢查全部）').setRequired(false).setAutocomplete(true)
+    )
+    .addBooleanOption(o =>
+      o.setName('notify_channel').setDescription('是否同時推送報告至指定通知頻道').setRequired(false)
+    ),
+
   // ========== Title 操作 ==========
   new SlashCommandBuilder()
     .setName('addsection')

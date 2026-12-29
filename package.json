@@ -5,7 +5,8 @@
   "type": "module",
   "main": "bot/index.js",
   "scripts": {
-    "start": "node bot/index.js"
+    "start": "node bot/index.js",
+    "test": "node --test"
   },
   "dependencies": {
     "discord.js": "^14.15.3",

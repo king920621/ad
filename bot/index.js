@@ -3,6 +3,7 @@ import { Client, GatewayIntentBits, REST, Routes } from 'discord.js';
 import { commands } from './commands.js';
 import { handleCommand, handleAutocomplete } from './handlers.js';
 import { readData, writeData } from './dataManager.js'; // ← 新增 writeData
+import { startPriceCheckScheduler } from './priceChecker.js';
 import fs from 'fs/promises';
 import path from 'path';
 
@@ -67,8 +68,10 @@ const client = new Client({ intents: [GatewayIntentBits.Guilds] });
 client.once('ready', async () => {
   console.log(`🤖 Bot 已上線：${client.user.tag}`);
   console.log(`📡 服務中 ${client.guilds.cache.size} 個伺服器`);
-    // 上線後立刻同步資料
+  // 上線後立刻同步資料
   await syncDataFromGitHub();
+  // 啟動每週 Yuyu-tei 自動查價通知排程
+  startPriceCheckScheduler(client);
 });
 
 // Autocomplete 事件
